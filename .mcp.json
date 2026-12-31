@@ -1,0 +1,10 @@
+{
+  "mcpServers": {
+    "spezi": {
+      "command": "spezi",
+      "args": [
+        "mcp"
+      ]
+    }
+  }
+}
