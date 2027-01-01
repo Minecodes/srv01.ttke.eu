@@ -7,6 +7,11 @@
     image = "docker.io/tiago2/cap:latest";
     port = 11118;
     valkeyMaxMemory = "128mb";
+    analytics = {
+      backend = "duckdb";
+      retentionDays = 30;
+      logChallenges = false;
+    };
     environmentFile = config.sops.templates."cap.env".path;
   };
 
@@ -15,7 +20,7 @@
     image = "ghcr.io/tiagozip/cap-gate:latest";
     port = 11115;
     capEndpoint = "https://cap.mcds.moe/445df892e0/";
-    events = false;
+    events = true;
     maze = true;
     mazeDenied = true;
     environmentFile = config.sops.templates."cap-gate.env".path;
