@@ -22,14 +22,17 @@
 
     secrets.url = "git+ssh://git@codeberg.org/Minecodes/secrets.git";
 
-    # Enabled in later rollout phases:
-    # api-mcds-moe = { url = "git+https://codeberg.org/Minecodes/api.mcds.moe.git"; flake = false; };
+    api-mcds-moe = {
+      url = "git+https://codeberg.org/Minecodes/api.mcds.moe.git";
+      inputs.nixpkgs.follows = "nixpkgs";
+    };
   };
 
-  outputs = { self, nixpkgs, nix-servers, sops-nix, comin, secrets }:
+  outputs = { self, nixpkgs, nix-servers, sops-nix, comin, secrets, api-mcds-moe }:
     {
       nixosConfigurations.srv01 = nixpkgs.lib.nixosSystem {
         system = "x86_64-linux";
+        specialArgs = { inherit api-mcds-moe; };
         modules = [
           { nixpkgs.overlays = [ comin.overlays.default ]; }
           nix-servers.nixosModules.default

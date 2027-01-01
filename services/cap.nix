@@ -23,6 +23,39 @@
     events = true;
     maze = true;
     mazeDenied = true;
+    policy = {
+      bots = [
+        {
+          name = "mcds-legal-bypass";
+          expression = ''host == "mcds.moe"'';
+          path_regex = "^/(imprint|privacy)(/.*)?$|^/_astro/";
+          action = "ALLOW";
+        }
+        { import = "(cap)/bad-clients.yaml"; }
+        { import = "(cap)/ai-crawlers.yaml"; }
+        {
+          import = "(cap)/signed-bots.yaml";
+          except = [
+            "signed-security"
+            "signed-ai-crawlers"
+            "signed-other"
+          ];
+        }
+        { import = "(cap)/search-engines.yaml"; }
+        { import = "(cap)/fake-search-engines.yaml"; }
+        { import = "(cap)/link-previews.yaml"; }
+        { import = "(cap)/well-known.yaml"; }
+        {
+          name = "everyone";
+          path_regex = ".*";
+          action = "CHALLENGE";
+        }
+      ];
+      status_codes = {
+        CHALLENGE = 200;
+        DENY = 403;
+      };
+    };
     environmentFile = config.sops.templates."cap-gate.env".path;
   };
 

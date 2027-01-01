@@ -14,8 +14,14 @@
 
   srv.caddy.enable = true;
 
-  # Protect mcds.moe with CAP-gate forward_auth and GDPR header stripping (spec 000007, 000014).
+  # Protect mcds.moe with CAP-gate while bypassing legal pages and Astro assets via GDPR proxy (spec 000007, 000008, 000014).
   services.caddy.virtualHosts."mcds.moe".extraConfig = ''
-    import gate http://127.0.0.1:11110
+    @legal path /imprint /imprint/* /privacy /privacy/* /_astro/*
+    handle @legal {
+      import gdpr http://127.0.0.1:11110
+    }
+    handle {
+      import gate http://127.0.0.1:11110
+    }
   '';
 }

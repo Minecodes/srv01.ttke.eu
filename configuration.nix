@@ -9,6 +9,7 @@
     ./host/comin.nix
     ./host/wireguard.nix
     ./services/mcds.nix
+    ./services/api.nix
     ./services/cap.nix
     ./services/stalwart.nix
     ./services/pocket-id.nix

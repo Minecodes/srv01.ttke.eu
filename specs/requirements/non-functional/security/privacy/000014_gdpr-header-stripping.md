@@ -9,6 +9,7 @@ structures:
   - "000001"
 implementation:
   - services/mcds.nix
+  - services/api.nix
   - services/cap.nix
 scope:
   - .

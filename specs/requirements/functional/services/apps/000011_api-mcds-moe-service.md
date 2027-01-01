@@ -7,7 +7,9 @@ owner: Minecodes
 updated: 2027-01-01
 structures:
   - "000001"
-implementation: null
+implementation:
+  - flake.nix
+  - services/api.nix
 scope:
   - .
 ---
