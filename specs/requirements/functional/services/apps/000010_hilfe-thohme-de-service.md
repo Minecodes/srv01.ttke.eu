@@ -7,7 +7,8 @@ owner: Minecodes
 updated: 2027-01-01
 structures:
   - "000001"
-implementation: null
+implementation:
+  - services/hilfe.nix
 scope:
   - .
 ---

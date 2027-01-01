@@ -10,6 +10,7 @@ structures:
 implementation:
   - services/mcds.nix
   - services/api.nix
+  - services/hilfe.nix
   - services/cap.nix
   - services/stalwart.nix
   - services/pocket-id.nix

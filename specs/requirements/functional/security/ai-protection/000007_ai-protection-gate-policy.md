@@ -12,6 +12,7 @@ implementation:
   - services/cap.nix
   - services/mcds.nix
   - services/api.nix
+  - services/hilfe.nix
   - services/stalwart.nix
   - services/pocket-id.nix
 scope:
