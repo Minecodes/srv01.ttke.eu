@@ -136,11 +136,11 @@
         "sops-nix": "sops-nix"
       },
       "locked": {
-        "lastModified": 1798829502,
-        "narHash": "sha256-1PsiaXhInk5ua6qb/CISBSKB9cvWvJoqguzioewmCpU=",
+        "lastModified": 1798830232,
+        "narHash": "sha256-rg1ET+GAJxnnv3TCsqwx5fbw8C7OK1VI3V3m/LLmIvw=",
         "ref": "refs/heads/master",
-        "rev": "8361ac70d8e94da44e6ac85f826d4851242b099e",
-        "revCount": 27,
+        "rev": "bbf7373ab959c72dc17443371461bc0bd35fc914",
+        "revCount": 28,
         "type": "git",
         "url": "ssh://git@codeberg.org/Minecodes/secrets.git"
       },
