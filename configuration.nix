@@ -7,9 +7,11 @@
     ./host/boot.nix
     ./host/network.nix
     ./host/comin.nix
+    ./host/wireguard.nix
     ./services/mcds.nix
     ./services/cap.nix
     ./services/stalwart.nix
+    ./services/pocket-id.nix
   ];
 
   srv.secrets.enable = true;

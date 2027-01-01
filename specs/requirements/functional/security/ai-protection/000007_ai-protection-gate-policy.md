@@ -11,6 +11,7 @@ structures:
 implementation:
   - services/cap.nix
   - services/stalwart.nix
+  - services/pocket-id.nix
 scope:
   - .
 ---
@@ -19,7 +20,7 @@ scope:
 
 `srv01.ttke.eu` must run `srv.cap` on `127.0.0.1:11118` and `srv.capGate` on `127.0.0.1:11115`.
 Caddy must apply `(gate)` to `mcds.moe`, `hilfe.thohme.de`, and `pics.mcds.moe`.
-Caddy must omit `(gate)` on `cap.mcds.moe`, `api.mcds.moe`, and `mail.mcds.moe`.
+Caddy must omit `(gate)` on `cap.mcds.moe`, `api.mcds.moe`, `mail.mcds.moe`, and `id.mcds.moe`.
 
 Reason: Browser-facing sites need proof-of-work bot protection while API, captcha, and mail endpoints stay reachable directly.
 

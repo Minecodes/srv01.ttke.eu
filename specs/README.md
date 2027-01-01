@@ -13,7 +13,7 @@ specs/
       host/      deployment, network
       network/   wireguard
       security/  ai-protection
-      services/  apps, caddy, stalwart
+      services/  apps, caddy, pocket-id, stalwart
     non-functional/
       host/      resources
       security/  privacy
@@ -42,6 +42,7 @@ specs/
 | [000011](requirements/functional/services/apps/000011_api-mcds-moe-service.md) | Run api.mcds.moe as Native NixOS Service | approved |
 | [000012](requirements/functional/services/apps/000012_pics-mcds-moe-service.md) | Run pics.mcds.moe as Podman Container | approved |
 | [000006](requirements/functional/services/caddy/000006_caddy-domain-routing.md) | Route Public Domains and Reverse Tunnels Through Caddy | approved |
+| [000017](requirements/functional/services/pocket-id/000017_pocket-id-service.md) | Configure Pocket ID OIDC Service on srv01.ttke.eu | approved |
 | [000009](requirements/functional/services/stalwart/000009_stalwart-mail-host.md) | Configure Stalwart Mail Server for srv01.ttke.eu | approved |
 | [000013](requirements/non-functional/host/resources/000013_vps-memory-budget.md) | Fit Active Services Within srv01 VPS Memory Budget | approved |
 | [000014](requirements/non-functional/security/privacy/000014_gdpr-header-stripping.md) | Strip Client Headers and Disable Access Logs | approved |

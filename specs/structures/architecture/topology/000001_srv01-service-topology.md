@@ -29,6 +29,7 @@ flowchart TD
   ApiService["api.mcds.moe (127.0.0.1:3000)"]
   PicsService["pics.mcds.moe Podman (127.0.0.1:11114)"]
   Stalwart["Stalwart (25/465/587/993, 127.0.0.1:8080)"]
+  PocketId["Pocket ID (127.0.0.1:1411)"]
   WireGuard["WireGuard wg0 (UDP 51820)"]
   ClientPeers["Client Peers (laptop, phone, pc)"]
   RemotePeers["Remote Peers (mc5, srv04, srv05, books)"]
@@ -47,6 +48,7 @@ flowchart TD
   Caddy -->|gate pics.mcds.moe| PicsService
   Caddy -->|cap.mcds.moe| CapService
   Caddy -->|mail.mcds.moe| Stalwart
+  Caddy -->|id.mcds.moe| PocketId
   Caddy -->|reverse tunnel| WireGuard
 
   HilfeService -->|form captcha| CapService
@@ -71,6 +73,7 @@ flowchart TD
 | `ApiService` | - | Native Go systemd service serving `api.mcds.moe`. |
 | `PicsService` | - | Podman OCI container serving `pics.mcds.moe`. |
 | `Stalwart` | - | Mail server with RocksDB storage, JMAP, and webadmin. |
+| `PocketId` | - | Native Pocket ID passkey OIDC identity provider. |
 | `WireGuard` | - | Hub interface `wg0` handling split-tunnel forwarding and reverse tunnels. |
 | `ClientPeers` | - | Personal devices connected over `wg0` for split-tunnel KDE Connect traffic. |
 | `RemotePeers` | - | Remote servers reachable over `wg0` for reverse-proxied services. |

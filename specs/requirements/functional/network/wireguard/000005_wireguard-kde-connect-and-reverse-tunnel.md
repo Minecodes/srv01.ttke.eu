@@ -7,7 +7,8 @@ owner: Minecodes
 updated: 2026-12-31
 structures:
   - "000001"
-implementation: null
+implementation:
+  - host/wireguard.nix
 scope:
   - .
 ---

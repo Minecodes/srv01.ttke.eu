@@ -45,11 +45,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798774913,
-        "narHash": "sha256-gEkQc2pXJPgWV6O6iRXUOIHnpHp3/bw0ECQofNs93/g=",
+        "lastModified": 1798808609,
+        "narHash": "sha256-5FG3jxR/+9yqEGl9X2lKqY8ViOm2XBbETwzr60acBO4=",
         "owner": "Minecodes",
         "repo": "nix-servers",
-        "rev": "901585d058c65b8b585a20309061eb8f1811e7e0",
+        "rev": "93fb3d46ab941bc465f001b469898ec20ae068b7",
         "type": "github"
       },
       "original": {
@@ -115,11 +115,11 @@
         "sops-nix": "sops-nix"
       },
       "locked": {
-        "lastModified": 1798774314,
-        "narHash": "sha256-xtNBZ4JO6YAA21RNYgMER9W+QRFbxuk8iCl5rA5wt+s=",
+        "lastModified": 1798808009,
+        "narHash": "sha256-LdYVhDnH+1oNajsG+CKtsl1W64IEitYWGUmxMHd+SHg=",
         "ref": "refs/heads/master",
-        "rev": "1833ed185fe5be7c06ec620d5e54bc79f278384e",
-        "revCount": 24,
+        "rev": "2457f470ff2be35c9eba0280bb5062fd88e3979b",
+        "revCount": 26,
         "type": "git",
         "url": "ssh://git@codeberg.org/Minecodes/secrets.git"
       },
