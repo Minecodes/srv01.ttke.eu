@@ -10,7 +10,7 @@ A new spec starts with `spezi new <kind> <area>/<topic> <name> "<title>" --scope
 specs/
   requirements/
     functional/
-      host/      network
+      host/      deployment, network
       network/   wireguard
       security/  ai-protection
       services/  apps, caddy, stalwart
@@ -20,6 +20,8 @@ specs/
   structures/
     architecture/  topology
     security/      ai-protection
+  workflow/
+    ci/  flake-updates
   decisions/
     architecture/  composition
   .upstream/
@@ -31,19 +33,21 @@ specs/
 | ID | Title | Status |
 | --- | --- | --- |
 | [000003](decisions/architecture/composition/000003_compose-from-nix-servers.md) | Compose srv01.ttke.eu From nix-servers and Secrets Flakes | approved |
-| [000004](requirements/functional/host/network/000004_host-network-and-firewall.md) | Configure Host Networking and Public Firewall Ports | draft |
+| [000016](requirements/functional/host/deployment/000016_comin-auto-deployment.md) | Deploy srv01.ttke.eu Automatically with Comin | approved |
+| [000004](requirements/functional/host/network/000004_host-network-and-firewall.md) | Configure Host Networking and Public Firewall Ports | approved |
 | [000005](requirements/functional/network/wireguard/000005_wireguard-kde-connect-and-reverse-tunnel.md) | Configure WireGuard Split-Tunnel for KDE Connect and Reverse Tunnel | approved |
 | [000007](requirements/functional/security/ai-protection/000007_ai-protection-gate-policy.md) | Protect Public Web Domains with CAP-gate and Dedicated Cap | approved |
-| [000008](requirements/functional/services/apps/000008_mcds-moe-service.md) | Run mcds.moe as Native NixOS Service | approved |
-| [000010](requirements/functional/services/apps/000010_hilfe-thohme-de-service.md) | Run hilfe.thohme.de as Native NixOS Service | approved |
+| [000008](requirements/functional/services/apps/000008_mcds-moe-service.md) | Run mcds.moe as Podman Container | approved |
+| [000010](requirements/functional/services/apps/000010_hilfe-thohme-de-service.md) | Run hilfe.thohme.de as Podman Container | approved |
 | [000011](requirements/functional/services/apps/000011_api-mcds-moe-service.md) | Run api.mcds.moe as Native NixOS Service | approved |
-| [000012](requirements/functional/services/apps/000012_pics-mcds-moe-service.md) | Run pics.mcds.moe as Native NixOS Service | approved |
+| [000012](requirements/functional/services/apps/000012_pics-mcds-moe-service.md) | Run pics.mcds.moe as Podman Container | approved |
 | [000006](requirements/functional/services/caddy/000006_caddy-domain-routing.md) | Route Public Domains and Reverse Tunnels Through Caddy | approved |
-| [000009](requirements/functional/services/stalwart/000009_stalwart-mail-host.md) | Configure Stalwart Mail Server for srv01.ttke.eu | draft |
+| [000009](requirements/functional/services/stalwart/000009_stalwart-mail-host.md) | Configure Stalwart Mail Server for srv01.ttke.eu | approved |
 | [000013](requirements/non-functional/host/resources/000013_vps-memory-budget.md) | Fit Active Services Within srv01 VPS Memory Budget | approved |
-| [000014](requirements/non-functional/security/privacy/000014_gdpr-header-stripping.md) | Strip Client Tracking Headers Before Upstream Proxying | approved |
+| [000014](requirements/non-functional/security/privacy/000014_gdpr-header-stripping.md) | Strip Client Headers and Disable Access Logs | approved |
 | [000001](structures/architecture/topology/000001_srv01-service-topology.md) | Component Topology of srv01.ttke.eu | approved |
 | [000002](structures/security/ai-protection/000002_cap-gate-request-flow.md) | CAP-gate Request Verification Sequence | approved |
+| [000015](workflow/ci/flake-updates/000015_flake-update-action.md) | Update Public Flake Inputs via Scheduled GitHub Action | approved |
 
 ## Upstream
 

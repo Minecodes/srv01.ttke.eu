@@ -2,12 +2,13 @@
 id: "000004"
 title: Configure Host Networking and Public Firewall Ports
 kind: functional
-status: draft
+status: approved
 owner: Minecodes
-updated: 2026-12-31
+updated: 2027-01-01
 structures:
   - "000001"
-implementation: null
+implementation:
+  - host/network.nix
 scope:
   - .
 ---

@@ -2,9 +2,9 @@
 id: "000009"
 title: Configure Stalwart Mail Server for srv01.ttke.eu
 kind: functional
-status: draft
+status: approved
 owner: Minecodes
-updated: 2026-12-31
+updated: 2027-01-01
 structures:
   - "000001"
 implementation: null

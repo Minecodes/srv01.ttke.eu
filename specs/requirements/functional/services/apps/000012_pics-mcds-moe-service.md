@@ -1,10 +1,10 @@
 ---
 id: "000012"
-title: Run pics.mcds.moe as Native NixOS Service
+title: Run pics.mcds.moe as Podman Container
 kind: functional
 status: approved
 owner: Minecodes
-updated: 2026-12-31
+updated: 2027-01-01
 structures:
   - "000001"
 implementation: null
@@ -12,12 +12,13 @@ scope:
   - .
 ---
 
-# Run pics.mcds.moe as Native NixOS Service
+# Run pics.mcds.moe as Podman Container
 
-`srv01.ttke.eu` must enable `srv.apps.pics` using a package built from `https://codeberg.org/Minecodes/pics.mcds.moe`.
-The service must bind to `127.0.0.1:11114` and load any runtime secrets from `sops-nix`.
+`srv01.ttke.eu` must run `codeberg.org/minecodes/pics.mcds.moe` pinned to a commit tag via `srv.podman`.
+The container must bind strictly to `127.0.0.1:11114` with `autoStart = true`.
+Runtime secrets must come from `sops-nix`.
 Caddy must proxy `pics.mcds.moe` to `127.0.0.1:11114` behind `(gate)`.
 
-Reason: Native deployment cuts memory use while CAP-gate protects hosted media from AI scrapers.
+Reason: Pinned Podman images simplify frontend deployment while CAP-gate protects hosted media from AI scrapers.
 
-Test: Evaluate `srv.apps.pics` on `srv01` and verify port `11114`, `sops-nix` configuration, and Caddy `(gate)` routing.
+Test: Evaluate `srv.podman.containers` on `srv01` and confirm pinned image, `127.0.0.1:11114`, `autoStart`, and Caddy `(gate)` routing.

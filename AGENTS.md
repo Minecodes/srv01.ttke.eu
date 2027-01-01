@@ -5,6 +5,7 @@ The rules for agents (A) and the workflow rules (W) that apply to this project. 
 
 | ID | Title | Status |
 | --- | --- | --- |
+| [000015](specs/workflow/ci/flake-updates/000015_flake-update-action.md) | Update Public Flake Inputs via Scheduled GitHub Action | approved |
 | [github.com/frederikbeimgraben/spezi:000045](specs/.upstream/github.com/frederikbeimgraben/spezi/agents/work/approval/000045_one-spec-per-question.md) | An agent asks for the approval of one spec in one question | approved |
 | [github.com/frederikbeimgraben/spezi:000046](specs/.upstream/github.com/frederikbeimgraben/spezi/agents/work/approval/000046_show-the-whole-spec.md) | An agent shows the whole spec for its approval | approved |
 | [github.com/frederikbeimgraben/spezi:000043](specs/.upstream/github.com/frederikbeimgraben/spezi/agents/work/questions/000043_ask-each-detail.md) | An agent asks the user about each open detail | approved |

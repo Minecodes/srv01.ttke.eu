@@ -1,22 +1,27 @@
 ---
 id: "000014"
-title: Strip Client Tracking Headers Before Upstream Proxying
+title: Strip Client Headers and Disable Access Logs
 kind: non-functional
 status: approved
 owner: Minecodes
-updated: 2026-12-31
+updated: 2027-01-01
 structures:
   - "000001"
-implementation: null
+implementation:
+  - services/mcds.nix
+  - services/cap.nix
 scope:
   - .
 ---
 
-# Strip Client Tracking Headers Before Upstream Proxying
+# Strip Client Headers and Disable Access Logs
 
 Caddy on `srv01.ttke.eu` must apply `(gate)` or `(gdpr)` to `mcds.moe`, `hilfe.thohme.de`, `api.mcds.moe`, and `pics.mcds.moe`.
-Upstream services must not receive `X-Forwarded-For`, `X-Real-IP`, `Forwarded`, `User-Agent`, `Referer`, or `True-Client-IP`.
+Those four upstreams must not receive `X-Forwarded-For`, `X-Real-IP`, `Forwarded`, `User-Agent`, `Referer`, `True-Client-IP`, or `Accept-Language`.
+Caddy on `cap.mcds.moe` must strip `X-Forwarded-For`, `X-Real-IP`, `Forwarded`, `Referer`, `True-Client-IP`, and `Accept-Language`.
+Caddy on `cap.mcds.moe` must forward `User-Agent` so Cap can reject non-browser clients.
+Caddy virtual hosts on `srv01.ttke.eu` must not write HTTP access logs to disk.
 
-Reason: Stripping client-identifying headers minimizes personal data exposure inside web applications.
+Reason: Header removal and disabled access logs minimize personal data while Cap keeps `User-Agent` for bot checks.
 
-Test: Inspect the generated Caddyfile and verify upstream header removal directives for all four virtual hosts.
+Test: Check the generated Caddyfile for header removal directives, preserved `User-Agent` on `cap.mcds.moe`, and absent access log blocks.

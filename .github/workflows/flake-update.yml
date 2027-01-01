@@ -1,0 +1,28 @@
+# Scheduled public Nix flake input update workflow (spec 000015).
+name: Update flake.lock
+
+on:
+  schedule:
+    - cron: "0 6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+  pull-requests: write
+
+jobs:
+  update-flake-lock:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+      - uses: cachix/install-nix-action@v31
+      - name: Update public flake inputs
+        run: nix flake update nixpkgs sops-nix nix-servers comin
+      - name: Create Pull Request
+        uses: peter-evans/create-pull-request@v8
+        with:
+          commit-message: "chore(nix): update public flake inputs"
+          title: "chore(nix): update public flake inputs"
+          body: "Automated daily update of public flake inputs (`nixpkgs`, `sops-nix`, `nix-servers`, `comin`). The private `secrets` input is intentionally skipped."
+          branch: update-flake-lock
+          delete-branch: true

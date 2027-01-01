@@ -4,7 +4,7 @@ title: Component Topology of srv01.ttke.eu
 kind: structure
 status: approved
 owner: Minecodes
-updated: 2026-12-31
+updated: 2027-01-01
 diagram: component
 implementation: null
 scope:
@@ -24,10 +24,10 @@ flowchart TD
   CapGate["CAP-gate (127.0.0.1:11115)"]
   CapService["Cap (127.0.0.1:11118)"]
   Valkey["Valkey (loopback)"]
-  McdsService["mcds.moe (127.0.0.1:11110)"]
-  HilfeService["hilfe.thohme.de (127.0.0.1:11117)"]
-  ApiService["api.mcds.moe (127.0.0.1:11113)"]
-  PicsService["pics.mcds.moe (127.0.0.1:11114)"]
+  McdsService["mcds.moe Podman (127.0.0.1:11110)"]
+  HilfeService["hilfe.thohme.de Podman (127.0.0.1:11117)"]
+  ApiService["api.mcds.moe (127.0.0.1:3000)"]
+  PicsService["pics.mcds.moe Podman (127.0.0.1:11114)"]
   Stalwart["Stalwart (25/465/587/993, 127.0.0.1:8080)"]
   WireGuard["WireGuard wg0 (UDP 51820)"]
   ClientPeers["Client Peers (laptop, phone, pc)"]
@@ -66,10 +66,10 @@ flowchart TD
 | `CapGate` | - | Local forward-auth gate protecting selected public web routes. |
 | `CapService` | - | Dedicated Cap instance serving route and form proof-of-work challenges. |
 | `Valkey` | - | Local in-memory store backing Cap challenge state. |
-| `McdsService` | - | Native systemd service serving `mcds.moe`. |
-| `HilfeService` | - | Native systemd service serving `hilfe.thohme.de`. |
-| `ApiService` | - | Native systemd service serving `api.mcds.moe`. |
-| `PicsService` | - | Native systemd service serving `pics.mcds.moe`. |
+| `McdsService` | - | Podman OCI container serving `mcds.moe`. |
+| `HilfeService` | - | Podman OCI container serving `hilfe.thohme.de`. |
+| `ApiService` | - | Native Go systemd service serving `api.mcds.moe`. |
+| `PicsService` | - | Podman OCI container serving `pics.mcds.moe`. |
 | `Stalwart` | - | Mail server with RocksDB storage, JMAP, and webadmin. |
 | `WireGuard` | - | Hub interface `wg0` handling split-tunnel forwarding and reverse tunnels. |
 | `ClientPeers` | - | Personal devices connected over `wg0` for split-tunnel KDE Connect traffic. |

@@ -4,10 +4,12 @@ title: Route Public Domains and Reverse Tunnels Through Caddy
 kind: functional
 status: approved
 owner: Minecodes
-updated: 2026-12-31
+updated: 2027-01-01
 structures:
   - "000001"
-implementation: null
+implementation:
+  - services/mcds.nix
+  - services/cap.nix
 scope:
   - .
 ---
@@ -15,7 +17,7 @@ scope:
 # Route Public Domains and Reverse Tunnels Through Caddy
 
 Caddy on `srv01.ttke.eu` must terminate automatic HTTPS for every hosted domain and reverse tunnel.
-Caddy must proxy `mcds.moe` to `127.0.0.1:11110`, `api.mcds.moe` to `127.0.0.1:11113`, and `pics.mcds.moe` to `127.0.0.1:11114`.
+Caddy must proxy `mcds.moe` to `127.0.0.1:11110`, `api.mcds.moe` to `127.0.0.1:3000`, and `pics.mcds.moe` to `127.0.0.1:11114`.
 Caddy must proxy `hilfe.thohme.de` to `127.0.0.1:11117`, `cap.mcds.moe` to `127.0.0.1:11118`, and `mail.ttke.eu` to `127.0.0.1:8080`.
 Caddy must route configured reverse-tunnel virtual hosts over `10.100.0.0/24`.
 
