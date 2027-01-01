@@ -1,4 +1,4 @@
-# Top-level NixOS configuration for srv01.ttke.eu (initial rollout: mcds.moe only).
+# Top-level NixOS configuration for srv01.ttke.eu.
 { ... }:
 
 {
@@ -9,6 +9,7 @@
     ./host/comin.nix
     ./services/mcds.nix
     ./services/cap.nix
+    ./services/stalwart.nix
   ];
 
   srv.secrets.enable = true;

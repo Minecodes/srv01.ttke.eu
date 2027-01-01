@@ -46,7 +46,7 @@ flowchart TD
   Caddy -->|gdpr api.mcds.moe| ApiService
   Caddy -->|gate pics.mcds.moe| PicsService
   Caddy -->|cap.mcds.moe| CapService
-  Caddy -->|mail.ttke.eu| Stalwart
+  Caddy -->|mail.mcds.moe| Stalwart
   Caddy -->|reverse tunnel| WireGuard
 
   HilfeService -->|form captcha| CapService

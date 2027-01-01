@@ -10,6 +10,7 @@ structures:
 implementation:
   - services/mcds.nix
   - services/cap.nix
+  - services/stalwart.nix
 scope:
   - .
 ---
@@ -18,9 +19,10 @@ scope:
 
 Caddy on `srv01.ttke.eu` must terminate automatic HTTPS for every hosted domain and reverse tunnel.
 Caddy must proxy `mcds.moe` to `127.0.0.1:11110`, `api.mcds.moe` to `127.0.0.1:3000`, and `pics.mcds.moe` to `127.0.0.1:11114`.
-Caddy must proxy `hilfe.thohme.de` to `127.0.0.1:11117`, `cap.mcds.moe` to `127.0.0.1:11118`, and `mail.ttke.eu` to `127.0.0.1:8080`.
+Caddy must proxy `hilfe.thohme.de` to `127.0.0.1:11117`, `cap.mcds.moe` to `127.0.0.1:11118`, and `mail.mcds.moe` to `127.0.0.1:8080`.
+Caddy must proxy HTTP `/.well-known/acme-challenge/*` requests for `srv01.ttke.eu` and `mail.mcds.moe` to `127.0.0.1:8080`.
 Caddy must route configured reverse-tunnel virtual hosts over `10.100.0.0/24`.
 
-Reason: One Caddy ingress centralizes TLS certificates, loopback routing, and WireGuard reverse-tunnel exposure.
+Reason: One Caddy ingress centralizes TLS certificates, loopback routing, Stalwart ACME routes, and WireGuard reverse-tunnel exposure.
 
-Test: Run `caddy validate` on the `srv01` Caddyfile and verify every domain and upstream mapping.
+Test: Run `caddy validate` on the `srv01` Caddyfile and check every domain, ACME route, and upstream mapping.
