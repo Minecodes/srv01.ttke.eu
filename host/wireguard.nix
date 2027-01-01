@@ -55,11 +55,6 @@
           "fd31:bf08:57cb:1::/64"
         ];
       }
-      {
-        name = "books";
-        publicKey = "fJ0OFhsRqsWu8kYKEM4uPYNggjAwDhhfSBb4DZRoATk=";
-        allowedIPs = [ "10.100.0.101/32" "fd31:bf08:57cb::a1/128" ];
-      }
     ];
   };
 }

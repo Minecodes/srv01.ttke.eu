@@ -32,7 +32,7 @@ flowchart TD
   PocketId["Pocket ID (127.0.0.1:1411)"]
   WireGuard["WireGuard wg0 (UDP 51820)"]
   ClientPeers["Client Peers (laptop, phone, pc)"]
-  RemotePeers["Remote Peers (mc5, srv04, srv05, books)"]
+  RemotePeers["Remote Peers (mc5, srv04, srv05 + VM subnet)"]
 
   Internet -->|HTTPS 443| Caddy
   Internet -->|SMTP/IMAPS| Stalwart

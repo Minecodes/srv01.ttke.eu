@@ -15,6 +15,7 @@ implementation:
   - services/stalwart.nix
   - services/pocket-id.nix
   - services/tinyauth.nix
+  - services/tunnels.nix
 scope:
   - .
 ---
@@ -27,7 +28,8 @@ Caddy must proxy `hilfe.thohme.de` to `127.0.0.1:11117`, `cap.mcds.moe` to `127.
 Caddy must proxy `id.mcds.moe` to `127.0.0.1:1411`.
 Caddy must proxy `auth.mcds.moe`, `auth.ttke.eu`, `auth.thohme.de`, and `auth.minecodes.de` to `127.0.0.1` ports `3010` through `3013`.
 Caddy must proxy HTTP `/.well-known/acme-challenge/*` requests for `srv01.ttke.eu` and `mail.mcds.moe` to `127.0.0.1:8080`.
-Caddy must route configured reverse-tunnel virtual hosts over `10.100.0.0/24`.
+Caddy must route configured reverse-tunnel virtual hosts over `10.100.0.0/24` and `10.101.0.0/24`.
+Caddy must route `books.ttke.eu` to `10.101.0.2:5000` in `gdpr` mode.
 
 Reason: One Caddy ingress centralizes TLS certificates, loopback routing, Stalwart ACME routes, and WireGuard reverse-tunnel exposure.
 

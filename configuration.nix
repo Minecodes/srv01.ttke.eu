@@ -15,6 +15,7 @@
     ./services/stalwart.nix
     ./services/pocket-id.nix
     ./services/tinyauth.nix
+    ./services/tunnels.nix
   ];
 
   srv.secrets.enable = true;
