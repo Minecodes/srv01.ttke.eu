@@ -14,6 +14,7 @@
     ./services/cap.nix
     ./services/stalwart.nix
     ./services/pocket-id.nix
+    ./services/tinyauth.nix
   ];
 
   srv.secrets.enable = true;

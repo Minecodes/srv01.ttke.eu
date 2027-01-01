@@ -13,7 +13,7 @@ specs/
       host/      deployment, network
       network/   wireguard
       security/  ai-protection
-      services/  apps, caddy, pocket-id, stalwart
+      services/  apps, caddy, pocket-id, stalwart, tinyauth
     non-functional/
       host/      resources
       security/  privacy
@@ -44,6 +44,7 @@ specs/
 | [000006](requirements/functional/services/caddy/000006_caddy-domain-routing.md) | Route Public Domains and Reverse Tunnels Through Caddy | approved |
 | [000017](requirements/functional/services/pocket-id/000017_pocket-id-service.md) | Configure Pocket ID OIDC Service on srv01.ttke.eu | approved |
 | [000009](requirements/functional/services/stalwart/000009_stalwart-mail-host.md) | Configure Stalwart Mail Server for srv01.ttke.eu | approved |
+| [000018](requirements/functional/services/tinyauth/000018_tinyauth-service.md) | Configure Multi-Domain Tinyauth Forward-Auth on srv01.ttke.eu | approved |
 | [000013](requirements/non-functional/host/resources/000013_vps-memory-budget.md) | Fit Active Services Within srv01 VPS Memory Budget | approved |
 | [000014](requirements/non-functional/security/privacy/000014_gdpr-header-stripping.md) | Strip Client Headers and Disable Access Logs | approved |
 | [000001](structures/architecture/topology/000001_srv01-service-topology.md) | Component Topology of srv01.ttke.eu | approved |
