@@ -21,6 +21,7 @@ Each instance must authenticate through Pocket ID at `https://id.mcds.moe` with 
 Each instance must load the Pocket ID client secret from `config.sops.templates."tinyauth.env".path`.
 Caddy must route `status.ttke.eu` to peer `srv04` port `3001` in `tinyauth` mode for groups `uptime`, `management`, and `admins`.
 Caddy must route `home.mcds.moe` to peer `srv04` port `11111` in `tinyauth` mode for groups `family` and `admins`.
+Caddy must route `pve.ttke.eu` to peer `srv05` port `8006` over HTTPS with `insecureTls` in `tinyauth` mode for group `admins`.
 
 Reason: Separate loopback Tinyauth instances isolate cookies per root domain and enforce Pocket ID group access on reverse tunnels.
 

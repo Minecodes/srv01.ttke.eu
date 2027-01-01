@@ -35,5 +35,14 @@ in
       mode = "tinyauth";
       groups = [ "family" "admins" ];
     };
+
+    "pve.ttke.eu" = {
+      peer = "srv05";
+      port = 8006;
+      scheme = "https";
+      insecureTls = true;
+      mode = "tinyauth";
+      groups = [ "admins" ];
+    };
   };
 }

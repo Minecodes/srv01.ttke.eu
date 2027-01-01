@@ -47,7 +47,13 @@
       {
         name = "srv05";
         publicKey = "RJvMSvKpdvfvZS6chc4ywM9+thxk+q1DVpvH+wwfpSI=";
-        allowedIPs = [ "10.100.0.9/32" "fd31:bf08:57cb::9/128" ];
+        # Host address first so srv.caddy.routes resolve srv05 to 10.100.0.9; then the Proxmox VM subnet (spec 000005).
+        allowedIPs = [
+          "10.100.0.9/32"
+          "fd31:bf08:57cb::9/128"
+          "10.101.0.0/24"
+          "fd31:bf08:57cb:1::/64"
+        ];
       }
       {
         name = "books";
