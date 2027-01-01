@@ -7,11 +7,11 @@
         ]
       },
       "locked": {
-        "lastModified": 1798823463,
-        "narHash": "sha256-y9r/ONH8GPAbtJksJKnJnInqf6DoQe3a3Z2a08H2lJw=",
+        "lastModified": 1798831854,
+        "narHash": "sha256-UhPUtv8EXhdW4hdoDo3fLjcQ1rqAfV8OdaGBxxwRYeM=",
         "ref": "refs/heads/main",
-        "rev": "6e331ade15c936629c5fe56507af5549a28cdf15",
-        "revCount": 62,
+        "rev": "7a41f026880e6c4f14aff888e9cc4e410a185341",
+        "revCount": 63,
         "type": "git",
         "url": "https://codeberg.org/Minecodes/api.mcds.moe.git"
       },
