@@ -23,17 +23,23 @@ in
 
   srv.caddy.routes = {
     "status.ttke.eu" = {
-      peer = "srv04";
-      port = 3001;
+      peer = "management";
+      port = 3002;
       mode = "tinyauth";
       groups = [ "uptime" "management" "admins" ];
     };
 
     "home.mcds.moe" = {
-      peer = "srv04";
+      peer = "management";
       port = 11111;
       mode = "tinyauth";
       groups = [ "family" "admins" ];
+    };
+
+    "homebox.ttke.eu" = {
+      peer = "management";
+      port = 7745;
+      mode = "tinyauth";
     };
 
     "pve.ttke.eu" = {
