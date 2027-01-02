@@ -7,7 +7,8 @@ owner: Minecodes
 updated: 2027-01-02
 structures:
   - "000001"
-implementation: null
+implementation:
+  - services/pics.nix
 scope:
   - .
 ---

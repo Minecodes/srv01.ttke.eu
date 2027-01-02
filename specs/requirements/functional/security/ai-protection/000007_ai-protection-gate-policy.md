@@ -13,6 +13,7 @@ implementation:
   - services/mcds.nix
   - services/api.nix
   - services/hilfe.nix
+  - services/pics.nix
   - services/stalwart.nix
   - services/pocket-id.nix
   - services/ntfy.nix

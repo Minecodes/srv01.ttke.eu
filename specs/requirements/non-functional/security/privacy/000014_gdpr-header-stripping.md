@@ -11,6 +11,7 @@ implementation:
   - services/mcds.nix
   - services/api.nix
   - services/hilfe.nix
+  - services/pics.nix
   - services/cap.nix
 scope:
   - .
