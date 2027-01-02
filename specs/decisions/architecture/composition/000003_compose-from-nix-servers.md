@@ -4,7 +4,7 @@ title: Compose srv01.ttke.eu From nix-servers and Secrets Flakes
 kind: decision
 status: approved
 owner: Minecodes
-updated: 2027-01-01
+updated: 2027-01-02
 implementation:
   - flake.nix
 scope:
@@ -24,7 +24,8 @@ Shared server modules live in `nix-servers`, while encrypted secrets already liv
 
 The `srv01.ttke.eu` flake must import `nix-servers`, `sops-nix`, and `git+ssh://git@codeberg.org/Minecodes/secrets.git`.
 The flake must pin Codeberg input `api.mcds.moe` for native `buildGoModule` builds.
-`srv01.ttke.eu` must run `mcds.moe`, `hilfe.thohme.de`, and `pics.mcds.moe` as pinned Podman OCI images from `codeberg.org/minecodes/*`.
+`srv01.ttke.eu` must run `mcds.moe` and `hilfe.thohme.de` as pinned Podman OCI images from `codeberg.org/minecodes/*`.
+`srv01.ttke.eu` must run `pics.mcds.moe` as a pinned Podman OCI image from `ghcr.io/minecodes/pics.mcds.moe`.
 
 ## Alternatives
 
