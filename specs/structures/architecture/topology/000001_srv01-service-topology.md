@@ -4,7 +4,7 @@ title: Component Topology of srv01.ttke.eu
 kind: structure
 status: approved
 owner: Minecodes
-updated: 2027-01-01
+updated: 2027-01-02
 diagram: component
 implementation: null
 scope:
@@ -30,6 +30,7 @@ flowchart TD
   PicsService["pics.mcds.moe Podman (127.0.0.1:11114)"]
   Stalwart["Stalwart (25/465/587/993, 127.0.0.1:8080)"]
   PocketId["Pocket ID (127.0.0.1:1411)"]
+  Ntfy["ntfy (127.0.0.1:2586)"]
   WireGuard["WireGuard wg0 (UDP 51820)"]
   ClientPeers["Client Peers (laptop, phone, pc)"]
   RemotePeers["Remote Peers (mc5, srv04, srv05 + VM subnet)"]
@@ -49,6 +50,7 @@ flowchart TD
   Caddy -->|cap.mcds.moe| CapService
   Caddy -->|mail.mcds.moe| Stalwart
   Caddy -->|id.mcds.moe| PocketId
+  Caddy -->|ntfy.mcds.moe| Ntfy
   Caddy -->|reverse tunnel| WireGuard
 
   HilfeService -->|form captcha| CapService
@@ -74,6 +76,7 @@ flowchart TD
 | `PicsService` | - | Podman OCI container serving `pics.mcds.moe`. |
 | `Stalwart` | - | Mail server with RocksDB storage, JMAP, and webadmin. |
 | `PocketId` | - | Native Pocket ID passkey OIDC identity provider. |
+| `Ntfy` | - | Native declarative ntfy push notification server. |
 | `WireGuard` | - | Hub interface `wg0` handling split-tunnel forwarding and reverse tunnels. |
 | `ClientPeers` | - | Personal devices connected over `wg0` for split-tunnel KDE Connect traffic. |
 | `RemotePeers` | - | Remote servers reachable over `wg0` for reverse-proxied services. |

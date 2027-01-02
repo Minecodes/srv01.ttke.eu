@@ -13,7 +13,7 @@ specs/
       host/      deployment, network
       network/   wireguard
       security/  ai-protection
-      services/  apps, caddy, pocket-id, stalwart, tinyauth
+      services/  apps, caddy, ntfy, pocket-id, stalwart, tinyauth
     non-functional/
       host/      resources
       security/  privacy
@@ -42,6 +42,7 @@ specs/
 | [000011](requirements/functional/services/apps/000011_api-mcds-moe-service.md) | Run api.mcds.moe as Native NixOS Service | approved |
 | [000012](requirements/functional/services/apps/000012_pics-mcds-moe-service.md) | Run pics.mcds.moe as Podman Container | approved |
 | [000006](requirements/functional/services/caddy/000006_caddy-domain-routing.md) | Route Public Domains and Reverse Tunnels Through Caddy | approved |
+| [000019](requirements/functional/services/ntfy/000019_ntfy-service.md) | Configure Declarative ntfy Service on srv01.ttke.eu | approved |
 | [000017](requirements/functional/services/pocket-id/000017_pocket-id-service.md) | Configure Pocket ID OIDC Service on srv01.ttke.eu | approved |
 | [000009](requirements/functional/services/stalwart/000009_stalwart-mail-host.md) | Configure Stalwart Mail Server for srv01.ttke.eu | approved |
 | [000018](requirements/functional/services/tinyauth/000018_tinyauth-service.md) | Configure Multi-Domain Tinyauth Forward-Auth on srv01.ttke.eu | approved |

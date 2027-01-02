@@ -15,6 +15,7 @@
     ./services/stalwart.nix
     ./services/pocket-id.nix
     ./services/tinyauth.nix
+    ./services/ntfy.nix
     ./services/tunnels.nix
   ];
 
